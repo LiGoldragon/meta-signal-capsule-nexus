@@ -6,7 +6,7 @@ Signal
 [ Owner.[ Nexus Translator ]                          ; types
   SettingName.[ HerdrPath CallTimeout OutputLimit TextBudget
                  StartTimeout Polling FrameCapacity TransportTimeout SubscriberCapacity Peer ]
-  Readiness.[ Awaiting.Vector<SettingName>
+  Readiness.[ Awaiting.⟦ SettingName ⟧
               Ready ]
   PathValue.String
   Timeout.Integer
