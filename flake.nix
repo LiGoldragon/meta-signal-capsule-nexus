@@ -37,7 +37,7 @@
             touch $out
           '';
           doc = doc "meta-signal-capsule-nexus" [ "default" "datom" ] [ "-D" "warnings" ];
-          generated = pkgs.runCommand "meta-signal-capsule-nexus-generated" { generator = ethos-zero.packages.${pkgs.stdenv.hostPlatform.system}.default; declaration = ./signal.ethos; committed = ./src/lib.rs; } ''
+          generated = pkgs.runCommand "meta-signal-capsule-nexus-generated" { generator = [ ethos-zero.packages.${pkgs.stdenv.hostPlatform.system}.default ]; declaration = ./signal.ethos; committed = ./src/lib.rs; } ''
             temporary="$(mktemp -d)"
             "$generator/bin/ethos-zero" "Generate.{ $declaration $temporary }" | grep -q '^Generated'
             cmp "$temporary/$(basename "$declaration" .ethos).rs" "$committed"
