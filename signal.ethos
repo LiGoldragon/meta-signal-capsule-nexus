@@ -1,9 +1,9 @@
 Signal
 [ translator:[ PeerBinding PeerId ] ]                 ; imports
 [ Configure.Set ]                                     ; inputs: apply one field
-[ Configured.{ Set Owner Readiness }                  ; outputs: applied field, owner and target readiness
+[ Configured.{ Set Keeper Readiness }                 ; outputs: applied field, keeper and target readiness
   ConfigureRefused.ConfigurationRefusal ]
-[ Owner.[ Nexus Translator ]                          ; types
+[ Keeper.[ Nexus Translator ]                         ; types
   SettingName.[ HerdrPath CallTimeout OutputLimit TextBudget
                  StartTimeout Polling FrameCapacity TransportTimeout SubscriberCapacity Peer ]
   Readiness.[ Awaiting.⟦ SettingName ⟧
@@ -28,6 +28,6 @@ Signal
   Message.String
   SocketPath.String
   BootstrapRefusal.{ SocketPath Message }
-  ConfigurationRefusal.[ Invalid.{ Owner SettingName Message }
+  ConfigurationRefusal.[ Invalid.{ Keeper SettingName Message }
                           UnknownPeer.PeerId
                           Unavailable.BootstrapRefusal ] ]

@@ -10,7 +10,7 @@ extern crate alloc;
 #[rustfmt::skip]
 #[derive(rkyv::Archive, rkyv::Serialize, rkyv::Deserialize, Clone, Debug, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "datom", derive(datom_codec::Datomizable, datom_codec::Composing))]
-pub enum Owner {
+pub enum Keeper {
     Nexus,
     Translator,
 }
@@ -98,7 +98,7 @@ pub struct BootstrapRefusal {
 #[derive(rkyv::Archive, rkyv::Serialize, rkyv::Deserialize, Clone, Debug, PartialEq, Eq, Hash)]
 #[cfg_attr(feature = "datom", derive(datom_codec::Datomizable, datom_codec::Composing))]
 pub struct Invalid_Data {
-    pub owner: Owner,
+    pub keeper: Keeper,
     pub setting_name: SettingName,
     pub message: Message,
 }
@@ -121,7 +121,7 @@ pub enum Input {
 #[cfg_attr(feature = "datom", derive(datom_codec::Datomizable, datom_codec::Composing))]
 pub struct Configured_Data {
     pub set: Set,
-    pub owner: Owner,
+    pub keeper: Keeper,
     pub readiness: Readiness,
 }
 #[rustfmt::skip]

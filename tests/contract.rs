@@ -87,11 +87,11 @@ where
 
 #[test]
 fn queries_and_responses_survive_the_binary_archive() {
-    use meta_signal_capsule_nexus::{Configured_Data, Owner, Readiness, Set, Timeout};
+    use meta_signal_capsule_nexus::{Configured_Data, Keeper, Readiness, Set, Timeout};
     archive_round_trip(&Input::Configure(Set::CallTimeout(Timeout(5000))));
     archive_round_trip(&Output::Configured(Configured_Data {
         set: Set::Polling(Timeout(100)),
-        owner: Owner::Translator,
+        keeper: Keeper::Translator,
         readiness: Readiness::Ready,
     }));
 }
