@@ -185,7 +185,7 @@ dependencies = [
 
 [[package]]
 name = "meta-signal-capsule-nexus"
-version = "2.0.2"
+version = "2.0.3"
 dependencies = [
  "datom-codec",
  "protos",
@@ -431,8 +431,8 @@ checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "translator"
-version = "0.9.0"
-source = "git+https://github.com/LiGoldragon/translator?rev=6b01be2eb78e46729713402af86c01f79ad037b5#6b01be2eb78e46729713402af86c01f79ad037b5"
+version = "0.11.0"
+source = "git+https://github.com/LiGoldragon/translator?rev=834a40c484ebb35977ccfcac282afa8b8013a536#834a40c484ebb35977ccfcac282afa8b8013a536"
 dependencies = [
  "datom-codec",
  "libc",

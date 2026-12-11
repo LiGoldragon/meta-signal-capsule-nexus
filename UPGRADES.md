@@ -1,5 +1,9 @@
 # Upgrades
 
+## 2.0.3 dependency repin
+
+Repins translator to 0.11.0 at 834a40c484ebb35977ccfcac282afa8b8013a536. Cargo.lock, Cargo.nix and crate hashes are regenerated together.
+
 ## 2.0.2 — shared codec train
 
 The meta vocabulary and archive layout are unchanged. Its declaration spells
