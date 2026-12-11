@@ -1,5 +1,14 @@
 # Upgrades
 
+## 2.0.2 — shared codec train
+
+The meta vocabulary and archive layout are unchanged. Its declaration spells
+the translator import as a rooted crate path and regenerates with Ethos Zero
+36.0.0 (`e6081fcc`). Use Signal 13.0.0 (`5864ab82`), translator 0.9.0
+(`6b01be2e`), Datom Codec 0.40.0 (`740e59ca`) and Protos 0.37.0
+(`e1d7e966`) together. This release does not change who handles
+`Configure.TextBudget`.
+
 ## 2.0.1 — joint translator dependency branch
 
 Unchanged Capsule vocabulary on Signal 12.0.0 and translator 0.8.0. No deployment.

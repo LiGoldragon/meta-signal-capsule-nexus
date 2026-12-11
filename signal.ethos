@@ -1,5 +1,5 @@
 Signal
-[ translator:[ PeerBinding PeerId ] ]                 ; imports
+[ :translator:[ PeerBinding PeerId ] ]                 ; imports
 [ Configure.Set ]                                     ; inputs: apply one field
 [ Configured.{ Set Keeper Readiness }                 ; outputs: applied field, keeper and target readiness
   ConfigureRefused.ConfigurationRefusal ]
