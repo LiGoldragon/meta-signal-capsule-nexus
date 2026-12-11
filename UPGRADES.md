@@ -1,5 +1,9 @@
 # Upgrades
 
+## 2.0.1 — joint translator dependency branch
+
+Unchanged Capsule vocabulary on Signal 12.0.0 and translator 0.8.0. No deployment.
+
 ## 2.0.0 — the configuration Keeper
 
 The configuration's keeper is named `Keeper`, where it was `Owner`, so the

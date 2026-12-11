@@ -66,15 +66,34 @@ name = "datom-codec"
 version = "0.33.1"
 source = "git+https://github.com/LiGoldragon/datom-codec?rev=09a0526#09a0526949b043f921b6d3ce115b7f455291f2e2"
 dependencies = [
- "datom-codec-derive",
- "protos",
+ "datom-codec-derive 0.32.3",
+ "protos 0.33.0",
  "rkyv",
+]
+
+[[package]]
+name = "datom-codec"
+version = "0.35.0"
+source = "git+https://github.com/LiGoldragon/datom-codec?rev=8c83c8ec4072a5d5ade1faca752d5b1c3a277f2f#8c83c8ec4072a5d5ade1faca752d5b1c3a277f2f"
+dependencies = [
+ "datom-codec-derive 0.33.0",
+ "protos 0.34.2",
 ]
 
 [[package]]
 name = "datom-codec-derive"
 version = "0.32.3"
 source = "git+https://github.com/LiGoldragon/datom-codec?rev=09a0526#09a0526949b043f921b6d3ce115b7f455291f2e2"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.119",
+]
+
+[[package]]
+name = "datom-codec-derive"
+version = "0.33.0"
+source = "git+https://github.com/LiGoldragon/datom-codec?rev=8c83c8ec4072a5d5ade1faca752d5b1c3a277f2f#8c83c8ec4072a5d5ade1faca752d5b1c3a277f2f"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -102,10 +121,10 @@ name = "ethos-zero"
 version = "22.0.0"
 source = "git+https://github.com/LiGoldragon/ethos-zero?rev=1976e45#1976e45fe1edfd5676cb33919dba1ec20c785a02"
 dependencies = [
- "datom-codec",
+ "datom-codec 0.33.1",
  "prettyplease",
  "proc-macro2",
- "protos",
+ "protos 0.33.0",
  "quote",
  "rkyv",
  "syn 3.0.5",
@@ -185,10 +204,10 @@ dependencies = [
 
 [[package]]
 name = "meta-signal-capsule-nexus"
-version = "2.0.0"
+version = "2.0.1"
 dependencies = [
- "datom-codec",
- "protos",
+ "datom-codec 0.33.1",
+ "protos 0.33.0",
  "rkyv",
  "signal",
  "translator",
@@ -265,6 +284,11 @@ source = "git+https://github.com/LiGoldragon/protos?rev=c93b598#c93b598025984f8a
 dependencies = [
  "rkyv",
 ]
+
+[[package]]
+name = "protos"
+version = "0.34.2"
+source = "git+https://github.com/LiGoldragon/protos?rev=88d3cdb6a59ac7399c81a672e2c469a85e4743cb#88d3cdb6a59ac7399c81a672e2c469a85e4743cb"
 
 [[package]]
 name = "ptr_meta"
@@ -364,13 +388,13 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "signal"
-version = "11.2.0"
-source = "git+https://github.com/LiGoldragon/signal?rev=4f5cbb9#4f5cbb9322ecae7a8821439179e778d495d7804a"
+version = "12.0.0"
+source = "git+https://github.com/LiGoldragon/signal?rev=5c1791aa885cdd24a107538a890186c130e1b7a7#5c1791aa885cdd24a107538a890186c130e1b7a7"
 dependencies = [
- "datom-codec",
+ "datom-codec 0.35.0",
  "ethos-zero",
  "futures-core",
- "protos",
+ "protos 0.34.2",
  "rkyv",
  "thiserror",
 ]
@@ -446,13 +470,13 @@ checksum = "1f3ccbac311fea05f86f61904b462b55fb3df8837a366dfc601a0161d0532f20"
 
 [[package]]
 name = "translator"
-version = "0.5.2"
-source = "git+https://github.com/LiGoldragon/translator?rev=29601a3#29601a3485bf8b726e7a2da7b3fa73a8a8bce58d"
+version = "0.8.0"
+source = "git+https://github.com/LiGoldragon/translator?rev=058074f61cae8bcb9c7e54fe6949093b8e1ff5d6#058074f61cae8bcb9c7e54fe6949093b8e1ff5d6"
 dependencies = [
- "datom-codec",
+ "datom-codec 0.33.1",
  "libc",
  "nix",
- "protos",
+ "protos 0.33.0",
  "rkyv",
  "rustix",
  "signal",
