@@ -185,7 +185,7 @@ dependencies = [
 
 [[package]]
 name = "meta-signal-capsule-nexus"
-version = "3.0.0"
+version = "3.0.1"
 dependencies = [
  "datom-codec",
  "nexus",
@@ -219,7 +219,7 @@ dependencies = [
 [[package]]
 name = "nexus"
 version = "0.15.0"
-source = "git+https://github.com/LiGoldragon/nexus?rev=2cfaf660a2ccbdae42f45579f29d97b51b3ff0a4#2cfaf660a2ccbdae42f45579f29d97b51b3ff0a4"
+source = "git+https://github.com/LiGoldragon/nexus?rev=aaf194984f5132a55a599288bc042687cd6b708d#aaf194984f5132a55a599288bc042687cd6b708d"
 dependencies = [
  "datom-codec",
  "ethos-zero",
@@ -388,8 +388,8 @@ dependencies = [
 
 [[package]]
 name = "signal-capsule-nexus"
-version = "5.0.1"
-source = "git+https://github.com/LiGoldragon/signal-capsule-nexus?rev=eba1f5aed9e38104086bd4758fa6c0d65144d5fe#eba1f5aed9e38104086bd4758fa6c0d65144d5fe"
+version = "5.0.2"
+source = "git+https://github.com/LiGoldragon/signal-capsule-nexus?rev=d85e9f6a587563543436965322fd5f99c1156b9e#d85e9f6a587563543436965322fd5f99c1156b9e"
 dependencies = [
  "datom-codec",
  "nexus",

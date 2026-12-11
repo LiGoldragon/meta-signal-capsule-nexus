@@ -614,7 +614,7 @@ rec {
       };
       "meta-signal-capsule-nexus" = rec {
         crateName = "meta-signal-capsule-nexus";
-        version = "3.0.0";
+        version = "3.0.1";
         edition = "2021";
         src = lib.cleanSourceWith { filter = sourceFilter;  src = ./.; };
         libName = "meta_signal_capsule_nexus";
@@ -715,8 +715,8 @@ rec {
         workspace_member = null;
         src = pkgs.fetchgit {
           url = "https://github.com/LiGoldragon/nexus";
-          rev = "2cfaf660a2ccbdae42f45579f29d97b51b3ff0a4";
-          sha256 = "0vfynnac95qrpj2amlmsqx9l630r7025fvdnxf1ighvafrk9cn35";
+          rev = "aaf194984f5132a55a599288bc042687cd6b708d";
+          sha256 = "0zdjs9s3ffymc5x2la7fqmm21p7q4sgzhvrz4fkrwzsx25ixhvh5";
         };
         dependencies = [
           {
@@ -1339,13 +1339,13 @@ rec {
       };
       "signal-capsule-nexus" = rec {
         crateName = "signal-capsule-nexus";
-        version = "5.0.1";
+        version = "5.0.2";
         edition = "2021";
         workspace_member = null;
         src = pkgs.fetchgit {
           url = "https://github.com/LiGoldragon/signal-capsule-nexus";
-          rev = "eba1f5aed9e38104086bd4758fa6c0d65144d5fe";
-          sha256 = "0ggzsrapbvin2jrr7c3g6w6zp9a1pcsb9z4qam9g0qdk9hlqkgsy";
+          rev = "d85e9f6a587563543436965322fd5f99c1156b9e";
+          sha256 = "0ljjjw557f95b641rlji4cfjv8qcakm8yhv5i2xvmgj2rvz8g72w";
         };
         libName = "signal_capsule_nexus";
         dependencies = [

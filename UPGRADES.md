@@ -1,5 +1,11 @@
 # Upgrades
 
+## 3.0.1 — Nexus and ordinary contract dependency refresh
+
+Pins Nexus to `aaf194984f5132a55a599288bc042687cd6b708d` and takes the
+ordinary contract at 5.0.2. Neither the meta vocabulary nor its greeting
+changes.
+
 ## 3.0.0 — pane operations on the meta contract
 
 The meta vocabulary gains Create, Start, Prompt, Press, Close, List and
