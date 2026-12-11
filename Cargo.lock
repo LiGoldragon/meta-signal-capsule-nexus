@@ -185,12 +185,14 @@ dependencies = [
 
 [[package]]
 name = "meta-signal-capsule-nexus"
-version = "2.0.3"
+version = "3.0.0"
 dependencies = [
  "datom-codec",
+ "nexus",
  "protos",
  "rkyv",
  "signal",
+ "signal-capsule-nexus",
  "translator",
 ]
 
@@ -212,6 +214,21 @@ dependencies = [
  "proc-macro2",
  "quote",
  "syn 2.0.119",
+]
+
+[[package]]
+name = "nexus"
+version = "0.15.0"
+source = "git+https://github.com/LiGoldragon/nexus?rev=2cfaf660a2ccbdae42f45579f29d97b51b3ff0a4#2cfaf660a2ccbdae42f45579f29d97b51b3ff0a4"
+dependencies = [
+ "datom-codec",
+ "ethos-zero",
+ "futures-util",
+ "protos",
+ "rkyv",
+ "signal",
+ "thiserror",
+ "tokio",
 ]
 
 [[package]]
@@ -370,6 +387,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "signal-capsule-nexus"
+version = "5.0.1"
+source = "git+https://github.com/LiGoldragon/signal-capsule-nexus?rev=eba1f5aed9e38104086bd4758fa6c0d65144d5fe#eba1f5aed9e38104086bd4758fa6c0d65144d5fe"
+dependencies = [
+ "datom-codec",
+ "nexus",
+ "protos",
+ "rkyv",
+ "signal",
+]
+
+[[package]]
 name = "simdutf8"
 version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -428,6 +457,15 @@ name = "tinyvec"
 version = "1.13.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
+
+[[package]]
+name = "tokio"
+version = "1.54.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "b52fd3255258d26fac7264ab5a76b53c13367136dc011d3d6ad4f8ed070396a3"
+dependencies = [
+ "pin-project-lite",
+]
 
 [[package]]
 name = "translator"

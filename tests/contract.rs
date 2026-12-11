@@ -47,6 +47,36 @@ mod text {
     }
 
     #[test]
+    fn pane_inputs_and_answers_round_trip() {
+        for query in [
+            "Create.{ audit fixture [] }",
+            "Start.{ { audit p } { fixture Codex Configured [] } fixture }",
+            "Prompt.{ { audit p } hello }",
+            "Press.{ { audit p } [ Enter ] }",
+            "Close.{ audit p }",
+            "List.audit",
+            "Subscribe.audit",
+        ] {
+            round_trip::<Input>(query);
+        }
+        for answer in [
+            "Created.Created.{ audit p }",
+            "Started.Done",
+            "Prompted.Done",
+            "Pressed.Done",
+            "Closed.Done",
+            "Listed.Listed.[]",
+            "Subscribed.Opened.[]",
+            "Subscribed.Changed.{ { audit p } None Idle Settled }",
+            "Subscribed.Lagged.[]",
+            "SubscribeRefused.Unknown.{ audit p }",
+            "Unobserved.Unsubmitted",
+        ] {
+            round_trip::<Output>(answer);
+        }
+    }
+
+    #[test]
     fn responses_round_trip() {
         round_trip::<Output>("Configured.{ CallTimeout.5000 Nexus Ready }");
         round_trip::<Output>("Configured.{ Polling.100 Translator Awaiting.[ HerdrPath ] }");

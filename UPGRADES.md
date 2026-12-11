@@ -1,5 +1,34 @@
 # Upgrades
 
+## 3.0.0 — pane operations on the meta contract
+
+The meta vocabulary gains Create, Start, Prompt, Press, Close, List and
+Subscribe beside Configure, each with the payload the ordinary contract gives
+it. Their answers: `Created`, `Started`, `Prompted`, `Pressed`, `Closed` and
+`Listed` carry the ordinary `Outcome`, `Subscribed` the ordinary stream of
+`Panes` and `Known`, and `SubscribeRefused` an `Outcome`. `Unobserved` answers
+a call whose herdr call was never made or never answered: a pane call that
+reaches a Nexus not yet ready is answered `Unobserved.Unsubmitted`. The pane
+data and stream frames come from the ordinary contract; this is a new meta
+wire version, not a change to the ordinary wire or Matrix. Capsule Nexus
+carries the calls out: the meta surface, the root of the Nexus, acts on any
+pane, whoever owns it.
+
+To upgrade: the daemon, the translator and the clients are rebuilt together.
+`ConfigureRefused` now follows the answers paired with the inputs, so an
+Output archived by 2.0.3 does not read as 3.0.0's. A match over `Input` or
+`Output` gains the new arms. The crate takes signal-capsule-nexus 5.0.1 and
+nexus 0.15.0, at the revisions the Capsule pins.
+
+**Host boundary:** nexus-serving does not bind a meta call to a kernel peer
+identity, and every process running as the operator's UID is an operator.
+Who reaches the meta socket is the host's to settle. The runtime place is
+created at 0700, but the pinned place preparer also accepts an existing
+owner-owned directory traversable by others. Socket permissions depend on
+umask: earlier checks observed 0755 with 0022 and 0777 with 000. Restrict
+effective access to the meta socket to operator credentials; directory
+ownership alone does not establish that.
+
 ## 2.0.3 dependency repin
 
 Repins translator to 0.11.0 at 834a40c484ebb35977ccfcac282afa8b8013a536. Cargo.lock, Cargo.nix and crate hashes are regenerated together.

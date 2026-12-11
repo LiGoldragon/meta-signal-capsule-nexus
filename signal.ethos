@@ -1,8 +1,26 @@
 Signal
-[ :translator:[ PeerBinding PeerId ] ]                 ; imports
-[ Configure.Set ]                                     ; inputs: apply one field
-[ Configured.{ Set Keeper Readiness }                 ; outputs: applied field, keeper and target readiness
-  ConfigureRefused.ConfigurationRefusal ]
+[ :translator:[ PeerBinding PeerId ]
+  :signal_capsule_nexus:[ Workspace Pane Command Label Text Keys Session Outcome Panes Known ]
+  :nexus:[ Unobserved ] ]
+[ Configure.Set
+  Create.Workspace
+  Start.{ Pane Command Label }
+  Prompt.{ Pane Text }
+  Press.{ Pane Keys }
+  Close.Pane
+  List.Session
+  Subscribe.Session ]
+[ Configured.{ Set Keeper Readiness }
+  Created.Outcome
+  Started.Outcome
+  Prompted.Outcome
+  Pressed.Outcome
+  Closed.Outcome
+  Listed.Outcome
+  Subscribed.Stream<Panes Known>
+  ConfigureRefused.ConfigurationRefusal
+  SubscribeRefused.Outcome
+  Unobserved ]
 [ Keeper.[ Nexus Translator ]                         ; types
   SettingName.[ HerdrPath CallTimeout OutputLimit TextBudget
                  StartTimeout Polling FrameCapacity TransportTimeout SubscriberCapacity Peer ]
