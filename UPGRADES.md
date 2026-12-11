@@ -1,5 +1,13 @@
 # Upgrades
 
+## 4.0.0 — generated meta contract identity
+
+Ethos Zero 41 generates `DIGEST` and `Contracted` for the meta input. The
+digest includes the translator, ordinary Capsule and Nexus wire
+namespaces. The vocabulary and archive layout are unchanged. Use with
+ordinary 6.0.0, translator 0.13.0, Nexus 0.17.0 and Signal 16.0.0. Move
+the matching Capsule daemon, translator and clients together.
+
 ## 3.0.1 — Nexus and ordinary contract dependency refresh
 
 Pins Nexus to `aaf194984f5132a55a599288bc042687cd6b708d` and takes the
