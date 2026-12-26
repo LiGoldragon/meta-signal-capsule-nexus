@@ -38,11 +38,11 @@ mod text {
 
     #[test]
     fn every_configure_shape_round_trips() {
-        round_trip::<Input>("Configure.HerdrPath.«/run/user/1001/herdr.sock»");
+        round_trip::<Input>("Configure.HerdrPath./run/user/1001/herdr.sock");
         round_trip::<Input>("Configure.CallTimeout.5000");
         round_trip::<Input>("Configure.TextBudget.{ 1024 16 }");
         round_trip::<Input>("Configure.SubscriberCapacity.8");
-        round_trip::<Input>("Configure.Peer.{ peerOne { 1000 4242 } }");
+        round_trip::<Input>("Configure.PeerBinding.{ peerOne { 1000 4242 } }");
         round_trip::<Input>("Configure.RemovePeer.peerOne");
     }
 
@@ -60,7 +60,7 @@ mod text {
             round_trip::<Input>(query);
         }
         for answer in [
-            "Created.Created.{ audit p }",
+            "Created.Pane.{ audit p }",
             "Started.Done",
             "Prompted.Done",
             "Pressed.Done",

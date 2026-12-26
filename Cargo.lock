@@ -63,8 +63,8 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
 name = "datom-codec"
-version = "0.41.0"
-source = "git+https://github.com/LiGoldragon/datom-codec?rev=f95dddeecaddf1a2ce9314e653c68862cc575e4d#f95dddeecaddf1a2ce9314e653c68862cc575e4d"
+version = "0.43.0"
+source = "git+https://github.com/LiGoldragon/datom-codec?rev=af2c61709a13ed0d6b1b708ad7ac230918fb415b#af2c61709a13ed0d6b1b708ad7ac230918fb415b"
 dependencies = [
  "datom-codec-derive",
  "protos",
@@ -73,8 +73,8 @@ dependencies = [
 
 [[package]]
 name = "datom-codec-derive"
-version = "0.35.0"
-source = "git+https://github.com/LiGoldragon/datom-codec?rev=f95dddeecaddf1a2ce9314e653c68862cc575e4d#f95dddeecaddf1a2ce9314e653c68862cc575e4d"
+version = "0.36.0"
+source = "git+https://github.com/LiGoldragon/datom-codec?rev=af2c61709a13ed0d6b1b708ad7ac230918fb415b#af2c61709a13ed0d6b1b708ad7ac230918fb415b"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -99,8 +99,8 @@ dependencies = [
 
 [[package]]
 name = "ethos-zero"
-version = "41.0.0"
-source = "git+https://github.com/LiGoldragon/ethos-zero?rev=ab7a180db70193a0e6cd0a6e4467b49aab977e74#ab7a180db70193a0e6cd0a6e4467b49aab977e74"
+version = "54.0.0"
+source = "git+https://github.com/LiGoldragon/ethos-zero?rev=75fa8a10689914efbead641e12c85e787e719a79#75fa8a10689914efbead641e12c85e787e719a79"
 dependencies = [
  "datom-codec",
  "fnv",
@@ -192,7 +192,7 @@ dependencies = [
 
 [[package]]
 name = "meta-signal-capsule-nexus"
-version = "4.0.0"
+version = "5.0.0"
 dependencies = [
  "datom-codec",
  "nexus",
@@ -225,8 +225,8 @@ dependencies = [
 
 [[package]]
 name = "nexus"
-version = "0.17.0"
-source = "git+https://github.com/LiGoldragon/nexus?rev=7708f8fd1e6dbea514946018f1b471e186bc4ab0#7708f8fd1e6dbea514946018f1b471e186bc4ab0"
+version = "0.21.0"
+source = "git+https://github.com/LiGoldragon/nexus?rev=ee666a19cf9897391101625e2974cb51cc4938f5#ee666a19cf9897391101625e2974cb51cc4938f5"
 dependencies = [
  "datom-codec",
  "ethos-zero",
@@ -278,8 +278,8 @@ dependencies = [
 
 [[package]]
 name = "protos"
-version = "0.37.0"
-source = "git+https://github.com/LiGoldragon/protos?rev=e1d7e966f5c2fbaa62c6fa543f1717f461eaa2a3#e1d7e966f5c2fbaa62c6fa543f1717f461eaa2a3"
+version = "0.38.0"
+source = "git+https://github.com/LiGoldragon/protos?rev=ad0264ba8929758e43fd0be1cf2d79a893326d4a#ad0264ba8929758e43fd0be1cf2d79a893326d4a"
 dependencies = [
  "rkyv",
 ]
@@ -382,8 +382,8 @@ checksum = "cf54715a573b99ac80df0bc206da022bcd442c974952c7b9720069370852e21f"
 
 [[package]]
 name = "signal"
-version = "16.0.0"
-source = "git+https://github.com/LiGoldragon/signal?rev=f8483cd7f8ad45ccf4067768bc8999a6b3ecfa6f#f8483cd7f8ad45ccf4067768bc8999a6b3ecfa6f"
+version = "20.0.0"
+source = "git+https://github.com/LiGoldragon/signal?rev=96e32521f36ea84992d21f12369a21605502f339#96e32521f36ea84992d21f12369a21605502f339"
 dependencies = [
  "datom-codec",
  "futures-core",
@@ -394,8 +394,8 @@ dependencies = [
 
 [[package]]
 name = "signal-capsule-nexus"
-version = "6.0.0"
-source = "git+https://github.com/LiGoldragon/signal-capsule-nexus?rev=45d4bb58afe14be55655eae6a9ca61c3b86de5cb#45d4bb58afe14be55655eae6a9ca61c3b86de5cb"
+version = "7.0.0"
+source = "git+https://github.com/LiGoldragon/signal-capsule-nexus?rev=0260b1814d2680e016d76bba59727ffcc6b1f464#0260b1814d2680e016d76bba59727ffcc6b1f464"
 dependencies = [
  "datom-codec",
  "nexus",
@@ -475,8 +475,8 @@ dependencies = [
 
 [[package]]
 name = "translator"
-version = "0.13.0"
-source = "git+https://github.com/LiGoldragon/translator?rev=ec4980317a06b2d0c2d3430e6d4f9e6dd47c7eb0#ec4980317a06b2d0c2d3430e6d4f9e6dd47c7eb0"
+version = "0.16.0"
+source = "git+https://github.com/LiGoldragon/translator?rev=a14353a7a592263e852d9ad4f0af588da82e9b62#a14353a7a592263e852d9ad4f0af588da82e9b62"
 dependencies = [
  "datom-codec",
  "libc",

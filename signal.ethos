@@ -22,30 +22,27 @@ Signal
   SubscribeRefused.Outcome
   Unobserved ]
 [ Keeper.[ Nexus Translator ]                         ; types
-  SettingName.[ HerdrPath CallTimeout OutputLimit TextBudget
+  SettingName.[ HerdrPath CallTimeout TextBudget
                  StartTimeout Polling FrameCapacity TransportTimeout SubscriberCapacity Peer ]
   Readiness.[ Awaiting.⟦ SettingName ⟧
               Ready ]
-  PathValue.String
   Timeout.Integer
   ByteLimit.Integer
   NodeLimit.Integer
   DepthLimit.Integer
-  BudgetValue.{ NodeLimit DepthLimit }
-  Set.[ HerdrPath.PathValue
+  Set.[ HerdrPath.String
         CallTimeout.Timeout
-        OutputLimit.ByteLimit
-        TextBudget.BudgetValue
+        TextBudget.{ NodeLimit DepthLimit }
         StartTimeout.Timeout
         Polling.Timeout
         FrameCapacity.ByteLimit
         TransportTimeout.Timeout
         SubscriberCapacity.Integer
-        Peer.PeerBinding
+        PeerBinding
         RemovePeer.PeerId ]
   Message.String
   SocketPath.String
   BootstrapRefusal.{ SocketPath Message }
   ConfigurationRefusal.[ Invalid.{ Keeper SettingName Message }
                           UnknownPeer.PeerId
-                          Unavailable.BootstrapRefusal ] ]
+                          BootstrapRefusal ] ]

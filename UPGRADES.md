@@ -1,5 +1,14 @@
 # Upgrades
 
+## 5.0.0
+
+Use Ethos Zero 54 and the ordinary contract of the same release. Generated
+greetings and the renamed configuration heads must be paired. Strings
+that can stand bare are refused in guillemets.
+
+Remove OutputLimit from configuration: Capsule now takes Signal’s limit.
+The setting was not kept in the pane Matrix.
+
 ## 4.0.0 — generated meta contract identity
 
 Ethos Zero 41 generates `DIGEST` and `Contracted` for the meta input. The

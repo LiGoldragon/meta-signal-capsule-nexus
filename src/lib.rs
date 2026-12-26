@@ -26,7 +26,6 @@ pub enum Keeper {
 pub enum SettingName {
     HerdrPath,
     CallTimeout,
-    OutputLimit,
     TextBudget,
     StartTimeout,
     Polling,
@@ -44,24 +43,6 @@ pub enum SettingName {
 pub enum Readiness {
     Awaiting(alloc::vec::Vec<SettingName>),
     Ready,
-}
-#[rustfmt::skip]
-#[derive(rkyv::Archive, rkyv::Serialize, rkyv::Deserialize, Clone, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
-#[cfg_attr(
-    feature = "datom",
-    derive(datom_codec::Datomizable, datom_codec::Compositional)
-)]
-#[rkyv(derive(PartialEq, Eq, PartialOrd, Ord))]
-pub struct PathValue(pub alloc::string::String);
-#[cfg(feature = "datom")]
-#[rustfmt::skip]
-impl datom_codec::Keying for PathValue {
-    fn as_word(&self) -> &str {
-        datom_codec::Keying::as_word(&self.0)
-    }
-    fn from_word(word: &str) -> Self {
-        Self(datom_codec::Keying::from_word(word))
-    }
 }
 #[rustfmt::skip]
 #[derive(rkyv::Archive, rkyv::Serialize, rkyv::Deserialize, Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash)]
@@ -97,7 +78,7 @@ pub struct DepthLimit(pub i64);
     feature = "datom",
     derive(datom_codec::Datomizable, datom_codec::Compositional)
 )]
-pub struct BudgetValue {
+pub struct TextBudget_Data {
     pub node_limit: NodeLimit,
     pub depth_limit: DepthLimit,
 }
@@ -108,16 +89,15 @@ pub struct BudgetValue {
     derive(datom_codec::Datomizable, datom_codec::Compositional)
 )]
 pub enum Set {
-    HerdrPath(PathValue),
+    HerdrPath(alloc::string::String),
     CallTimeout(Timeout),
-    OutputLimit(ByteLimit),
-    TextBudget(BudgetValue),
+    TextBudget(TextBudget_Data),
     StartTimeout(Timeout),
     Polling(Timeout),
     FrameCapacity(ByteLimit),
     TransportTimeout(Timeout),
     SubscriberCapacity(i64),
-    Peer(translator::PeerBinding),
+    PeerBinding(translator::PeerBinding),
     RemovePeer(translator::PeerId),
 }
 #[rustfmt::skip]
@@ -186,7 +166,7 @@ pub struct Invalid_Data {
 pub enum ConfigurationRefusal {
     Invalid(Invalid_Data),
     UnknownPeer(translator::PeerId),
-    Unavailable(BootstrapRefusal),
+    BootstrapRefusal(BootstrapRefusal),
 }
 #[rustfmt::skip]
 #[derive(rkyv::Archive, rkyv::Serialize, rkyv::Deserialize, Clone, Debug, PartialEq, Eq, Hash)]
@@ -364,10 +344,14 @@ impl Answerable for Input {
 }
 #[rustfmt::skip]
 pub const DIGEST: ::signal::ContractDigest = ::signal::Handshake::composed(
-    ::signal::ContractDigest(3112021310469062270i64),
+    ::signal::ContractDigest(-2070287202766989005i64),
     &[::translator::DIGEST, ::signal_capsule_nexus::DIGEST, ::nexus::DIGEST],
 );
 #[rustfmt::skip]
 impl ::signal::Contracted for Input {
     const CONTRACT_DIGEST: ::signal::ContractDigest = DIGEST;
+}
+#[rustfmt::skip]
+impl ::signal::Greeting for Input {
+    const GREETING: ::signal::ContractDigest = DIGEST;
 }
