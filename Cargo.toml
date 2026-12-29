@@ -1,6 +1,6 @@
 [package]
 name = "meta-signal-capsule-nexus"
-version = "5.0.1"
+version = "5.0.2"
 edition = "2021"
 rust-version = "1.89"
 
@@ -12,8 +12,8 @@ default = []
 datom = ["dep:datom-codec", "dep:protos", "translator/datom", "signal/datom", "signal-capsule-nexus/datom", "nexus/datom"]
 
 [dependencies]
-signal-capsule-nexus = { git = "https://github.com/LiGoldragon/signal-capsule-nexus", rev = "0260b1814d2680e016d76bba59727ffcc6b1f464", default-features = false }
-nexus = { git = "https://github.com/LiGoldragon/nexus", rev = "ee666a19cf9897391101625e2974cb51cc4938f5", default-features = false }
+signal-capsule-nexus = { git = "https://github.com/LiGoldragon/signal-capsule-nexus", rev = "250dd9da1fbdd340d849abf3501663e46ccc0a4e", default-features = false }
+nexus = { git = "https://github.com/LiGoldragon/nexus", rev = "268ca5fff1772e24c367be65074f848d4f9c5206", default-features = false }
 datom-codec = { git = "https://github.com/LiGoldragon/datom-codec", rev = "af2c61709a13ed0d6b1b708ad7ac230918fb415b", optional = true }
 protos = { git = "https://github.com/LiGoldragon/protos", rev = "ad0264ba8929758e43fd0be1cf2d79a893326d4a", optional = true }
 rkyv = { version = "0.8", default-features = false, features = ["std", "bytecheck", "little_endian", "pointer_width_32", "unaligned"] }
